@@ -16,7 +16,7 @@ function App() {
         <div className="flex gap-4 flex-col lg:flex-row">
           <div
             id="section-1"
-            className="w-full lg:w-[400px] flex flex-col gap-4"
+            className="w-full lg:w-[400px] lg:shrink-0 flex flex-col gap-4"
           >
             <AnimatedCardWrapper delay={0}>
               <ThemeCard />
@@ -24,19 +24,23 @@ function App() {
             <AnimatedCardWrapper delay={160}>
               <UserProfileCard />
             </AnimatedCardWrapper>
-            <AnimatedCardWrapper delay={320}>
-              <ExperienceTree />
+            <AnimatedCardWrapper delay={320} className="hidden lg:block">
+              <SkillsCard />
             </AnimatedCardWrapper>
           </div>
           <div id="section-2" className="flex flex-1 flex-col gap-4 min-w-0">
             <AnimatedCardWrapper delay={80}>
-              <FeatProjectsCard />
+              <ExperienceTree />
             </AnimatedCardWrapper>
             <AnimatedCardWrapper delay={240}>
+              <FeatProjectsCard />
+            </AnimatedCardWrapper>
+            {/* On narrow screens skills sit below the main content instead of the sidebar */}
+            <AnimatedCardWrapper delay={320} className="lg:hidden">
               <SkillsCard />
             </AnimatedCardWrapper>
             <AnimatedCardWrapper delay={400}>
-              <div className="flex gap-4 flex-col lg:flex-row">
+              <div className="flex gap-4 flex-col xl:flex-row">
                 <EducationCard />
                 <ContactCard />
               </div>

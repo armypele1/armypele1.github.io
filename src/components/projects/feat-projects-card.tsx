@@ -1,15 +1,22 @@
 import { Button } from "../ui/button";
 import { Card, CardHeader, CardContent, CardFooter } from "../ui/card";
 import ProjectCard from "./project-card";
+import dailyStoryThumbnail from "../../assets/dailystory.png";
 import alienTossThumbnail from "../../assets/alientoss.jpg";
-import ddpmThumbnail from "../../assets/ddpm.jpg";
 import vrEngineThumbnail from "../../assets/VREngine.jpg";
 import firemapperThumbnail from "../../assets/firemapper.jpg";
 
 const cards = [
   {
+    header: "Daily Story",
+    description:
+      "A daily branching-story web game: one new interactive story a day, with your choices compared against every other reader's. Go API, React front end, PostgreSQL and Stripe, deployed on Fly.io.",
+    imageUrl: dailyStoryThumbnail,
+  },
+  {
     header: "Alien Toss",
-    description: "A 3D physics-based mobile game built with Unity.",
+    description:
+      "A physics-based mobile arcade game for Android built in Unity 6, with multiple game modes, unlockable cosmetics, daily prizes and leaderboards.",
     url: "https://alientoss.com",
     imageUrl: alienTossThumbnail,
   },
@@ -25,13 +32,6 @@ const cards = [
     description: "A graphics engine built in Python for VR applications.",
     url: "https://github.com/armypele1/VR-Graphics-Engine",
     imageUrl: vrEngineThumbnail,
-  },
-  {
-    header: "Diffusion Model",
-    description: "A deep learning generative model implemented in PyTorch.",
-    url: "https://github.com/armypele1/Deep-Learning-Generative-Model",
-    imageUrl: ddpmThumbnail,
-    tile: true,
   },
 ];
 
