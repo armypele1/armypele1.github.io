@@ -6,7 +6,7 @@ const ThemeCard = () => {
   return (
     <Card className="w-[100%] flex flex-row justify-between">
       <CardHeader>
-        <CardTitle>Welcome 👋</CardTitle>
+        <CardTitle>Hello</CardTitle>
         <CardDescription>this is my portfolio</CardDescription>
       </CardHeader>
       <CardHeader>
