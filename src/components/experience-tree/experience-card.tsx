@@ -37,7 +37,7 @@ const ExperienceCard = ({
         className="absolute -left-0.5 top-3.5 -bottom-10 w-0.5 bg-stone-300 dark:bg-zinc-700 group-last:bottom-0"
       />
       {/* Timeline node */}
-      <span className="absolute -left-[9px] top-1.5 h-4 w-4 bg-primary ring-4 ring-card" />
+      <span className="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full bg-primary ring-4 ring-card" />
 
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <h3 className="text-lg font-bold">
@@ -88,7 +88,7 @@ const ExperienceCard = ({
               aria-expanded={isOpen}
               onClick={() => onToggle(key)}
               className={cn(
-                "border p-4 text-left transition-colors hover:bg-secondary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                "rounded-2xl border p-4 text-left transition-colors hover:bg-secondary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                 isOpen && "bg-secondary/30",
               )}
             >

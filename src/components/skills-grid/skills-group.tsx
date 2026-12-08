@@ -10,7 +10,7 @@ const SkillsGroup = ({ title, children }: PropsWithChildren<Props>) => {
       <h3 className="text-lg font-light absolute top-0 left-4 overflow-y-visible bg-card px-2">
         {title}
       </h3>
-      <div className="border-2 p-4 pt-7 flex-1">
+      <div className="border-2 rounded-2xl p-4 pt-7 flex-1">
         <div className="grid grid-cols-3 sm:grid-cols-4 gap-4 text-muted-foreground">
           {children}
         </div>

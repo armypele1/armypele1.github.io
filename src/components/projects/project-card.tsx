@@ -40,7 +40,7 @@ const ProjectCard = ({ header, description, imageUrl, tile, url }: Props) => {
         <Card
           onClick={() => setIsOpen(true)}
           className={cn(
-            "w-full h-[140px] bg-cover bg-center cursor-pointer",
+            "w-full h-[140px] bg-cover bg-center cursor-pointer rounded-2xl",
             tile && "bg-auto",
           )}
           style={{
@@ -67,7 +67,7 @@ const ProjectCard = ({ header, description, imageUrl, tile, url }: Props) => {
               <div className="fixed inset-0 z-50 flex items-center justify-center pointer-events-none">
                 <motion.div
                   layoutId={layoutId}
-                  className="shadow-xl bg-cover bg-center pointer-events-auto max-w-xl w-full mx-6"
+                  className="rounded-3xl shadow-xl bg-cover bg-center pointer-events-auto max-w-xl w-full mx-6"
                   style={{}}
                   transition={{
                     duration: 0.2, // faster (default is ~0.3–0.5)
@@ -78,7 +78,7 @@ const ProjectCard = ({ header, description, imageUrl, tile, url }: Props) => {
                     <Button
                       variant="secondary"
                       size="icon"
-                      className="absolute top-2 right-2 z-50 size-8"
+                      className="absolute top-3 right-3 z-50 rounded-full size-8"
                       onClick={() => setIsOpen(false)}
                     >
                       <X className="size-4" />
